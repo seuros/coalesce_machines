@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/seuros/coalesce_machines/compare/coalesce-machines-v0.8.1...coalesce-machines-v0.8.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([d3bd17b](https://github.com/seuros/coalesce_machines/commit/d3bd17b2619496b18d72881b3c0c9684a6badf84))
+
 ## [0.8.1](https://github.com/seuros/coalesce_machines/compare/coalesce-machines-v0.8.0...coalesce-machines-v0.8.1) (2026-11-16)
 
 
